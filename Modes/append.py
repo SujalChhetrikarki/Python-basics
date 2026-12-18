@@ -5,7 +5,6 @@ new_data = {
     "Class": [10, 10],
     "Marks": [88, 92]
 }
-
 df = pd.DataFrame(new_data)
 
 df.to_csv(
