@@ -1,4 +1,4 @@
-file = open("student.txt", "r+")
+file = open("student.csv", "r+")
 
 data = file.read()
 
@@ -7,7 +7,7 @@ print(data)
 
 file.seek(0)
 
-file.write("Name: Hari\n")
+file.write("Ansh\n")
 
 file.close()
 
