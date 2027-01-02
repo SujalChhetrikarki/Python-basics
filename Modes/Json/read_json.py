@@ -7,4 +7,4 @@ print(data)
 
 print("student Name:", data["Name"])
 print("student Class:", data["Class"])
-print("student Marks:", data["Marks"])
+print("students Marks:", data["Marks"])
